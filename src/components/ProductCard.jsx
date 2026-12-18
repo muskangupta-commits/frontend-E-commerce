@@ -56,6 +56,10 @@ const ProductCard = ({ product }) => {
             alt={product.name}
             className="product-image"
             loading="lazy"
+            onError={(e) => {
+              e.currentTarget.onerror = null;
+              e.currentTarget.src = 'https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=600';
+            }}
           />
         </Link>
 
@@ -109,7 +113,6 @@ const ProductCard = ({ product }) => {
           <div className="product-rating">
             <Star size={14} fill="var(--color-star, #F59E0B)" color="var(--color-star, #F59E0B)" />
             <span>{product.rating}</span>
-            <span style={{ color: 'var(--text-muted)', fontSize: '0.75rem' }}>(Verified)</span>
           </div>
         )}
 

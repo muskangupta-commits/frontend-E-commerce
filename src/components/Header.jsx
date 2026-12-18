@@ -4,7 +4,6 @@ import { useAuth } from '../context/AuthContext';
 import { useCart } from '../context/CartContext';
 import { useWishlist } from '../context/WishlistContext';
 import SearchBar from './SearchBar';
-import ThemeToggle from './ThemeToggle';
 import {
   ShoppingCart,
   Heart,
@@ -74,7 +73,6 @@ const Header = () => {
           </div>
 
           <div className="header-actions">
-            <ThemeToggle />
 
             {isAuthenticated && (
               <Link to="/orders" className="header-btn hide-on-mobile" title="My Orders">
@@ -205,7 +203,7 @@ const Header = () => {
                     <Link to="/" onClick={closeMenu}>Home</Link>
                   </li>
                   <li>
-                    <Link to="/products" onClick={closeMenu}>All Products & Materials</Link>
+                    <Link to="/products" onClick={closeMenu}>All Products</Link>
                   </li>
                   <li>
                     <Link to="/cart" onClick={closeMenu}>

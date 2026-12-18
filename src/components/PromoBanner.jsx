@@ -9,14 +9,14 @@ const PromoBanner = () => {
       <div className="promo-banner-card promo-card-kitchen">
         <div className="promo-card-content">
           <span className="promo-badge-tag">
-            <Zap size={13} /> Kitchen Appliances
+            <Zap size={13} /> Kitchen Essentials
           </span>
           <h3 className="promo-heading">Mixers, Grinders & Juicers</h3>
           <p className="promo-paragraph">
-            High-torque 750W copper motors with multi-utility jars. Save up to 45% today.
+            Durable 500W–750W mixer grinders with stainless steel jars. Up to 45% off.
           </p>
           <Link to="/products?category=Home+%26+Kitchen" className="promo-cta-btn">
-            <span>Explore Kitchen Deals</span>
+            <span>Explore Kitchen</span>
             <ArrowRight size={16} />
           </Link>
         </div>
@@ -34,14 +34,14 @@ const PromoBanner = () => {
       <div className="promo-banner-card promo-card-fashion">
         <div className="promo-card-content">
           <span className="promo-badge-tag" style={{ backgroundColor: 'rgba(124, 58, 237, 0.12)', color: 'var(--color-accent-purple)', borderColor: 'rgba(124, 58, 237, 0.25)' }}>
-            <Sparkles size={13} /> Trending Wardrobe
+            Men's Fashion
           </span>
-          <h3 className="promo-heading">Men's Shirts & Urban Wear</h3>
+          <h3 className="promo-heading">Casual Shirts & Everyday Wear</h3>
           <p className="promo-paragraph">
-            Breathable premium cotton linen, check styles & smart casuals.
+            Cotton linen, checks, and everyday essentials in comfortable fits.
           </p>
           <Link to="/products?category=Fashion" className="promo-cta-btn">
-            <span>Browse Apparel</span>
+            <span>Shop Fashion</span>
             <ArrowRight size={16} />
           </Link>
         </div>

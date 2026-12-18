@@ -21,9 +21,9 @@ const Cart = () => {
         <div className="empty-state">
           <ShoppingCart className="empty-state-icon" />
           <h3>Your Shopping Cart is Empty</h3>
-          <p>Explore thousands of trending items across electronics, fashion, and essentials.</p>
+          <p>Looks like you haven't added anything to your cart yet.</p>
           <Link to="/products" className="btn btn-primary btn-lg">
-            Start Shopping Now
+            Browse Products
           </Link>
         </div>
       </div>

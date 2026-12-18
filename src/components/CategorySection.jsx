@@ -61,7 +61,7 @@ const CategorySection = () => {
       <div className="section-header">
         <div>
           <h2 className="section-title">Shop by Category</h2>
-          <p className="section-subtitle">Explore hand-picked collections across trending departments</p>
+          <p className="section-subtitle">Browse products by department</p>
         </div>
         <Link to="/products" className="btn btn-secondary btn-sm">
           <span>Browse All</span>

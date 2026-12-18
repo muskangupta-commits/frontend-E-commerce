@@ -4,23 +4,23 @@ import { Truck, ShieldCheck, RotateCcw, Headphones } from 'lucide-react';
 const BENEFITS = [
   {
     icon: Truck,
-    title: 'Fast & Reliable Delivery',
-    description: 'Quick dispatch on millions of verified items',
+    title: 'Free Delivery Over ₹500',
+    description: 'Fast dispatch across India',
   },
   {
     icon: ShieldCheck,
-    title: '100% Secure Payments',
-    description: 'Protected with Stripe encryption & Cash on Delivery',
+    title: 'Secure Checkout',
+    description: 'Card payments & Cash on Delivery',
   },
   {
     icon: RotateCcw,
-    title: 'Easy 7-Day Returns',
-    description: 'Hassle-free replacement or quick refund',
+    title: '7-Day Returns',
+    description: 'Simple returns and replacements',
   },
   {
     icon: Headphones,
-    title: 'Dedicated 24/7 Support',
-    description: 'Expert customer assistance whenever you need',
+    title: 'Customer Support',
+    description: 'Help with orders via phone & email',
   },
 ];
 

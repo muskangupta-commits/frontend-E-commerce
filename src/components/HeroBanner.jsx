@@ -5,14 +5,14 @@ import { ArrowRight, ChevronLeft, ChevronRight, Zap, Sparkles, Star } from 'luci
 const HERO_SLIDES = [
   {
     id: 'slide_1',
-    badge: 'Mega Festive Deals • Up to 65% OFF',
-    title: 'Smart Shopping, Curated for You',
-    description: 'Explore verified electronics, flagship smartphones, mixer grinders, and men’s fashion with fast Cash on Delivery.',
+    badge: 'Festive Sale • Up to 65% OFF',
+    title: 'Electronics, Home & Everyday Essentials',
+    description: 'Shop smartphones, kitchen appliances, and casual wear with Cash on Delivery and fast shipping.',
     ctaText: 'Shop All Deals',
     ctaLink: '/products',
     secondaryCtaText: 'Kitchen & Mixers',
     secondaryCtaLink: '/products?category=Home+%26+Kitchen',
-    image: 'https://images.unsplash.com/photo-1695048133142-1a20484d2569?w=600&auto=format&fit=crop&q=80',
+    image: 'https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=600&auto=format&fit=crop&q=80',
     productName: 'iPhone 15 Pro (Natural Titanium)',
     productPrice: '₹1,27,990',
     originalPrice: '₹1,34,900',
@@ -20,9 +20,9 @@ const HERO_SLIDES = [
   },
   {
     id: 'slide_2',
-    badge: 'Home & Kitchen Bonanza • Special Discount',
-    title: 'High-Power Kitchen Mixers & Tools',
-    description: 'Upgrade your culinary setup with 750W high-torque motor mixer grinders and multi-utility stainless steel jars.',
+    badge: 'Home & Kitchen Offers',
+    title: 'Kitchen Mixers & Daily Appliances',
+    description: 'Reliable 500W–750W mixer grinders and stainless steel jars built for everyday Indian cooking.',
     ctaText: 'Explore Kitchen Deals',
     ctaLink: '/products?category=Home+%26+Kitchen',
     secondaryCtaText: 'Browse Appliances',
@@ -35,12 +35,12 @@ const HERO_SLIDES = [
   },
   {
     id: 'slide_3',
-    badge: 'New Season Wardrobe • Fresh Arrivals',
-    title: 'Men’s Urban Shirts & Everyday Style',
-    description: 'Breathe easy in 100% pure linen casual shirts, check patterns, and versatile apparel crafted for maximum comfort.',
+    badge: 'New Season Arrivals',
+    title: 'Men’s Casual Shirts & Everyday Wear',
+    description: 'Cotton and linen casual shirts in classic fits, solids, and checks for work or weekends.',
     ctaText: 'Shop Men’s Fashion',
     ctaLink: '/products?category=Fashion',
-    secondaryCtaText: 'View Collections',
+    secondaryCtaText: 'View Shirts',
     secondaryCtaLink: '/products?search=shirt',
     image: 'https://images.unsplash.com/photo-1596755094514-f87e34085b2c?w=600&auto=format&fit=crop&q=80',
     productName: 'Allen Solly Cotton Casual Shirt',
@@ -50,10 +50,10 @@ const HERO_SLIDES = [
   },
   {
     id: 'slide_4',
-    badge: 'Audio & Wearables • Top Rated',
-    title: 'Immersive Sound & Smart Wearables',
-    description: 'Industry-leading noise cancelling headphones, GPS fitness watches, and high-fidelity wireless audio accessories.',
-    ctaText: 'Explore Audio & Wearables',
+    badge: 'Audio & Wearables',
+    title: 'Headphones & Smartwatches',
+    description: 'Noise-cancelling wireless headphones, earbuds, and fitness smartwatches at great prices.',
+    ctaText: 'Explore Audio',
     ctaLink: '/products?category=Electronics',
     secondaryCtaText: 'View Smartwatches',
     secondaryCtaLink: '/products?category=Accessories',
@@ -120,7 +120,7 @@ const HeroBanner = () => {
       <div className="hero-image-col">
         <div className="hero-spotlight-card">
           <span className="hero-product-badge">
-            <Sparkles size={13} /> Spotlight Deal
+            Featured Deal
           </span>
           <div className="hero-product-img-box">
             <img
@@ -128,6 +128,10 @@ const HeroBanner = () => {
               src={slide.image}
               alt={slide.productName}
               className="hero-product-img"
+              onError={(e) => {
+                e.currentTarget.onerror = null;
+                e.currentTarget.src = 'https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=600';
+              }}
             />
           </div>
           <div className="hero-product-details">

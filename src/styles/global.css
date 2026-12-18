@@ -1,12 +1,12 @@
 @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap');
 
 :root {
-  /* Exact Design Tokens from Master Prompt Section 3 */
-  --color-primary: #155DFC;
-  --color-primary-hover: #1049D8;
-  --color-primary-active: #0B3CB8;
-  --color-primary-light: #EFF6FF;
-  --color-primary-border: #BFDBFE;
+  /* Brand & UI Palette: Deep Emerald Teal + Warm Slate */
+  --color-primary: #0F766E;
+  --color-primary-hover: #0D5E58;
+  --color-primary-active: #115E59;
+  --color-primary-light: #F0FDFA;
+  --color-primary-border: #99F6E4;
 
   --color-background: #F8FAFC;
   --color-surface: #FFFFFF;
@@ -62,7 +62,7 @@
   --primary: var(--color-primary);
   --primary-hover: var(--color-primary-hover);
   --primary-light: var(--color-primary-light);
-  --primary-glow: rgba(21, 93, 252, 0.18);
+  --primary-glow: rgba(15, 118, 110, 0.16);
 
   --secondary: #059669;
   --secondary-hover: #047857;

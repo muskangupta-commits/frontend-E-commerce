@@ -56,51 +56,45 @@ const Home = () => {
         {/* 3. SHOP BY CATEGORY SECTION (PDF Section 11) */}
         <CategorySection />
 
-        {/* 4. BEST DEALS & DISCOUNTS (PDF Section 13) */}
+        {/* 4. BEST DEALS & DISCOUNTS */}
         <ProductSection
-          title="Best Deals & Discounts"
-          description="Limited-time price drops on verified electronics, kitchen tools, and essentials"
+          title="Best Deals"
+          description="Price drops on popular electronics, kitchen appliances, and essentials"
           products={bestDeals}
           viewAllLink="/products"
           loading={loading}
-          badgeText="Up to 65% OFF"
+          badgeText="Limited Offers"
           icon={Tag}
         />
 
-        {/* 5. PROMOTIONAL BANNERS (PDF Section 14) */}
+        {/* 5. PROMOTIONAL BANNERS */}
         <PromoBanner />
 
-        {/* 6. FEATURED PRODUCTS (PDF Section 13) */}
+        {/* 6. FEATURED PRODUCTS */}
         <ProductSection
           title="Featured Products"
-          description="Hand-picked flagship gadgets and premium recommendations for everyday lifestyle"
+          description="Popular picks across electronics, fashion, and home"
           products={featured}
           viewAllLink="/products"
           loading={loading}
-          badgeText="Curated Quality"
-          icon={Sparkles}
         />
 
-        {/* 7. TRENDING NOW (PDF Section 13) */}
+        {/* 7. TRENDING NOW */}
         <ProductSection
-          title="Trending Now"
-          description="Customer favorites with verified 4.5+ star ratings and outstanding reviews"
+          title="Top Rated"
+          description="Highest-rated products from customer reviews"
           products={trending}
           viewAllLink="/products"
           loading={loading}
-          badgeText="Top Rated"
-          icon={Flame}
         />
 
-        {/* 8. NEW ARRIVALS (PDF Section 13) */}
+        {/* 8. NEW ARRIVALS */}
         <ProductSection
           title="New Arrivals"
-          description="Explore fresh stock, seasonal fashion additions, and next-gen electronic devices"
+          description="Recently added products in store"
           products={newArrivals}
           viewAllLink="/products"
           loading={loading}
-          badgeText="Fresh In Stock"
-          icon={Clock}
         />
       </div>
     </div>
